@@ -1,4 +1,4 @@
-# Aplikasi Real Count Pemilihan — CRUD Java Swing & JDBC MySQL
+# Aplikasi Real Count Pemilihan
 
 Repository ini berisi project UTS mata kuliah **Pemrograman Berorientasi Objek 2 (PBO 2)** yang mengimplementasikan operasi CRUD pada database MySQL menggunakan Java Swing (`JFrame`) dan JDBC di Apache NetBeans IDE.
 
